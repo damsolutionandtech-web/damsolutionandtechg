@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dam Solution & Tech</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Background Video -->
+    <video id="bgVideo" class="bg-video" muted playsinline>
+      <source src="sfastvidl-video.mp4" type="video/mp4" />
+    </video>
+
+    <!-- Background audio removed to disable site-wide sound -->
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+      <div class="modal-content">
+        <button class="modal-close" id="closeModal">&times;</button>
+        <h2>to unlock subscription info you have to click the submit button b </h2>
+        <form id="loginForm">
+          <div class="form-group social-icons">
+            <a href="https://www.instagram.com/damsolutionandtech" target="_blank" class="instagram-link">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm4.846-10.405c0 .795.645 1.44 1.44 1.44s1.44-.645 1.44-1.44-.645-1.44-1.44-1.44-1.44.645-1.44 1.44z"/>
+              </svg>
+            </a>
+          </div>
+          <div class="form-group email-info">
+            <p>Email: <strong>damsolutionandtech@gmail.com</strong></p>
+          </div>
+          <div class="form-group">
+            <button type="submit" class="btn-submit">Submit</button>
+          </div>
+          <div class="form-group policy-group">
+            <label>
+              <input type="checkbox" id="policyAccepted" name="policyAccepted" required />
+              <span>I accept the policy</span>
+            </label>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Video Popup -->
+    <div id="submitVideoPopup" class="modal" style="display:none;">
+      <div class="modal-content video-modal">
+        <button class="modal-close" id="closeSubmitVideoPopup">&times;</button>
+        <video id="submitVideo" class="submit-video" autoplay muted playsinline>
+          <source src="WhatsApp Video 2026-06-20 at 6.02.31 PM.mp4" type="video/mp4" />
+          Your browser does not support HTML5 video.
+        </video>
+      </div>
+    </div>
+
+    <!-- Submit Popup -->
+    <div id="submitImagePopup" class="modal" style="display:none;">
+      <div class="modal-content">
+        <button class="modal-close" id="closeSubmitImagePopup">&times;</button>
+        <img id="subscriptionPopupImage" src="Gemini_Generated_Image_chv6f3chv6f3chv6.png" alt="Subscription image" />
+        <div class="subscription-buttons">
+          <button class="price-btn">$29</button>
+          <button class="price-btn">$49</button>
+          <button class="price-btn">$99</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Google Project Info Modal -->
+    <div id="googleProjectModal" class="modal" style="display:none;">
+      <div class="modal-content">
+        <button class="modal-close" id="closeGoogleProjectModal">&times;</button>
+        <h2>Complete Your Profile</h2>
+        <form id="googleProjectForm">
+          <div class="form-group email-info">
+            <p>Email: <strong>damsolutionandtech@gmail.com</strong></p>
+          </div>
+          <div class="form-group">
+            <button type="submit" class="btn-submit">Complete Signup</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <aside id="submitPopup" class="toast-popup">Our team will connect with you in a moment</aside>
+
+    <div class="container">
+      <header class="site-header">
+        <div class="header-inner">
+          <a href="#home" class="brand">
+            <img src="logo 2.PNG" alt="Dam Solution & Tech logo" />
+            <span>Dam Solution & Tech</span>
+          </a>
+          <nav class="site-nav" aria-label="Primary navigation">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+          </nav>
+          <button class="nav-toggle" aria-label="Toggle navigation">
+            <span></span>
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section id="home" class="hero">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <p class="eyebrow">Web development made bright</p>
+              <h1>Clean HTML, CSS, and JavaScript websites for modern brands</h1>
+              <p class="lead">
+                I build polished front-end experiences with crisp layouts, clear
+                interactions, and responsive design that looks great on every
+                device.
+              </p>
+              <div class="action-group">
+                <span class="unlock-note">THIS BUTTON WILL ONLY UNLOCK WHEN YOU SUBMIT YOUR EMAIL, NAME, AND PROJECT INFO</span>
+                <a href="#" class="btn disabled" id="mainActionBtn" aria-disabled="true">Book Subscription</a>
+              </div>
+            </div>
+            <div class="hero-panel">
+              <h3>Recent highlights</h3>
+              <p>
+                Simple, fully responsive websites with modern layout, readable
+                typography, and a professional visual style.
+              </p>
+              <ul>
+                <li>Fast loading pages</li>
+                <li>Mobile-friendly design</li>
+                <li>Clean, maintainable code</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section id="about" class="section">
+          <div class="section-heading">
+            <h2>About Me</h2>
+          </div>
+          <div class="card">
+            <p>
+              I specialize in building front-end back-end and full-stack websites using HTML, CSS, and
+              JavaScript. I focus on delivering clear design, fast performance,
+              and user-friendly interfaces.
+            </p>
+          </div>
+        </section>
+
+        <section id="skills" class="section">
+          <div class="section-heading">
+            <h2>Skills</h2>
+          </div>
+          <div class="skill-grid">
+            <div class="skill-item">HTML5</div>
+            <div class="skill-item">CSS3</div>
+            <div class="skill-item">JavaScript</div>
+            <div class="skill-item">Responsive Design</div>
+            <div class="skill-item">Animations</div>
+            <div class="skill-item">Performance</div>
+          </div>
+        </section>
+
+        <section id="team" class="section hidden-section">
+          <div class="section-heading">
+            <h2>Team</h2>
+          </div>
+          <div class="team-grid">
+            <div class="team-card">
+              <h4>Daniel Salvatore</h4>
+              <p>Production Web Developer</p>
+            </div>
+            <div class="team-card">
+              <h4>Mickyel Amir</h4>
+              <p>Graphic Designer</p>
+            </div>
+            <div class="team-card">
+              <h4>Alisha Irfan</h4>
+              <p>Web Guidance Agent</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="projects" class="section">
+          <div class="section-heading">
+            <h2>Projects</h2>
+          </div>
+          <div class="grid-3">
+            <div class="project-card">
+              <h4>Modern landing page</h4>
+              <p>Bright, simple design with strong visual hierarchy.</p>
+            </div>
+            <div class="project-card">
+              <h4>Analytics interface</h4>
+              <p>Readable data layout with responsive cards and clean spacing.</p>
+            </div>
+            <div class="project-card">
+              <h4>Product website</h4>
+              <p>Polished sections that guide visitors clearly through your offer.</p>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+    <footer class="site-footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <p><a href="mailto:damsolutionandtech@gmail.com">Email: damsolutionandtech@gmail.com</a></p>
+        
+        </div>
+        <div class="footer-section">
+          <h4>Follow Us</h4>
+          <p><a href="https://www.instagram.com/damsolutionandtech?igsh=anl4YTdzeXFxam5i" target="_blank">Instagram</a></p>
+        </div>
+        <div class="footer-section">
+          <p>&copy; All rights belong to DAM SOLUTION AND TECH</p>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+    <script type="module" src="register.js" defer></script>
+  </body>
+</html>
